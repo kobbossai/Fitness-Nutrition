@@ -1,0 +1,17 @@
+{
+  "name": "personal-health-nutrition",
+  "version": "1.5.13",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.5.10",
+    "@neondatabase/serverless": "1.0.2"
+  }
+}

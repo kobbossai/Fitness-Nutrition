@@ -1,0 +1,10 @@
+name = "my-private-meal-estimator"
+main = "meal-worker.mjs"
+compatibility_date = "2026-01-15"
+
+[ai]
+binding = "AI"
+
+[vars]
+MODEL = "SELECT_A_COMPATIBLE_WORKERS_AI_MODEL"
+# Store MEAL_SECRET via the provider's secret manager; never in this file.
